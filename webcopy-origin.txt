@@ -1,0 +1,688 @@
+Uri: https://cdn.jsdelivr.net/npm/sweetalert2@11
+File Name: C:\Downloaded Web Sites\lojasegura.site\npm\sweetalert2@11
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap
+File Name: C:\Downloaded Web Sites\lojasegura.site\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/icon?family=Material+Icons
+File Name: C:\Downloaded Web Sites\lojasegura.site\icon
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/materialicons/v143/flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+File Name: C:\Downloaded Web Sites\lojasegura.site\s\materialicons\v143\flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLEj6V1s.ttf
+File Name: C:\Downloaded Web Sites\lojasegura.site\s\poppins\v22\pxiByp8kv8JHgFVrLEj6V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v22/pxiByp8kv8JHgFVrLGT9V1s.ttf
+File Name: C:\Downloaded Web Sites\lojasegura.site\s\poppins\v22\pxiByp8kv8JHgFVrLGT9V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v22/pxiEyp8kv8JHgFVrFJA.ttf
+File Name: C:\Downloaded Web Sites\lojasegura.site\s\poppins\v22\pxiEyp8kv8JHgFVrFJA.ttf
+Content Type: font/ttf
+
+Uri: https://lojasegura.site/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/images/9.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\9.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/background.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\background.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/balde1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\balde1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/balde2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\balde2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/batata1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\batata1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/batata2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\batata2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/cliente1.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente1.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente10.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente10.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente12.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente12.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente15.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente15.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente18.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente18.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente19.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente19.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente2.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente2.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente3.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente3.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente4.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente4.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/cliente6.jpg
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\cliente6.jpg
+Content Type: image/jpeg
+
+Uri: https://lojasegura.site/images/combo1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\combo1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo10.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo10.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo5.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo5.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo6.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo6.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo7.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo7.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo8.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo8.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/copo9.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\copo9.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/images/logo3.png
+File Name: C:\Downloaded Web Sites\lojasegura.site\images\logo3.png
+Content Type: image/png
+
+Uri: https://lojasegura.site/index.html
+File Name: C:\Downloaded Web Sites\lojasegura.site\index.html
+Content Type: text/html
+
+Uri: https://lojasegura.site/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/js/delivry.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\js\delivry.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\js\jquery.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/images/balde1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\images\balde1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-1l/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-1l\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/images/batata1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\images\batata1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-300ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-300ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/images/batata2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\images\batata2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-500ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-500ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/images/balde2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\images\balde2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/1-copo-700ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\1-copo-700ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/2copos1litro/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/2copos1litro/images/copo7.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\images\copo7.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/2copos1litro/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/2copos1litro/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\2copos1litro\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/promo300ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/promo300ml/images/copo2.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\images\copo2.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo300ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo300ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo300ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/promo500ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/promo500ml/images/copo5.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\images\copo5.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo500ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo500ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo500ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/promo700ml/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/promo700ml/images/copo6.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\images\copo6.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo700ml/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/promo700ml/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\promo700ml\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/images/copo10.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\images\copo10.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero2copos1litro/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero2copos1litro\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/images/copo8.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\images\copo8.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero300mlpromo/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero300mlpromo\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/images/copo9.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\images\copo9.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero500mlpromo/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero500mlpromo\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\index.htm
+Content Type: text/html
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/css/delivry.css
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\css\delivry.css
+Content Type: text/css
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/images/combo1.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\images\combo1.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/images/logo.webp
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\images\logo.webp
+Content Type: image/webp
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/all.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/jquery.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/latest.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\latest.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/latest_1.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\latest_1.js
+Content Type: application/x-javascript
+
+Uri: https://lojasegura.site/paginas/zero700mlpromo/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\lojasegura.site\paginas\zero700mlpromo\js\sweetalert.min.js
+Content Type: application/x-javascript
+
